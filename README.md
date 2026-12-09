@@ -10,7 +10,7 @@ Every flagship tool includes a **Free Trial ($0)** to test on your own timeline 
 
 | Tool / Pack | Best For | Format | Resolve Support | Pricing | Links & Walkthrough |
 |---|---|---|---|---|---|
-| **MapKinetic** | Offline animated travel & documentary route maps | `.drfx` Edit Page Generator | Resolve **21.2+** (Free & Studio) | Free Trial `$0` · Full `$49` | [Get MapKinetic](https://iamkoltunov.gumroad.com/l/mapkinetic?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=mapkinetic) · [Preview](https://youtu.be/AX5FY_p1Spk) · [Tutorial](https://youtu.be/PIUw2P3CslY) |
+| **MapKinetic** | Offline animated travel & documentary route maps | `.drfx` Edit Page Generator | Resolve **21.2+** (Free & Studio) | Free Trial `$0` · Full `$49` | [Get MapKinetic](https://iamkoltunov.gumroad.com/l/mapkinetic?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=mapkinetic) · [Preview](https://youtu.be/AX5FY_p1Spk) · [What's New 1.1](https://youtu.be/cPaD954HtC4) · [1.1 Tutorial](https://youtu.be/Q7rOWc997a0) |
 | **Animated Data Charts** | Excel / Google Sheets → animated Bar Race, Line & Share charts | `.drfx` Edit Page Generators | Resolve **21.2+** (Free & Studio) | Free Trial `$0` · Full `$25` | [Get Charts](https://iamkoltunov.gumroad.com/l/davincidatacharts?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=animated_data_charts) · [Preview](https://youtu.be/jnJRLYVsYV8) · [Tutorial](https://youtu.be/6fuGPHC_-rc) |
 | **MultiFrame** | Automatic split-screen grids, collages & up to 50-clip video walls | Lua Script + `.drfx` | Resolve **20.3+ / 21.x** (Free & Studio) | Free Trial `$0` (1–3 clips) · Full `$35` (1–50 clips) | [Get MultiFrame](https://iamkoltunov.gumroad.com/l/multiframe-for-davinci-resolve?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=multiframe) · [Preview](https://youtu.be/mf42Ss6I9YU) · [Trial Tutorial](https://youtu.be/e3cZdp2FA0c) · [50-Clip Wall](https://youtu.be/pk4QJMA6lFY) |
 | **Kinetic Slides** | Modular animated typography & photo/video slide layouts | Fusion Macro / `.drfx` | Resolve Free & Studio | Free Demo `$0` · Full `$17` | [Get Kinetic Slides](https://iamkoltunov.gumroad.com/l/nmpov?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=kinetic_slides) · [Preview](https://youtu.be/mIkPOvIU2O4) |
@@ -46,13 +46,13 @@ Includes **all 5 full versions** in one one-time purchase with automatic access 
 
 ### 1. MapKinetic — Offline Animated Route Maps for DaVinci Resolve
 Type `"Rome; Tokyo"` or paste latitude/longitude coordinates directly into the Inspector on the Edit page — no external map tiles, no API keys, and no internet connection required.
-- **2 to 8 stops:** ~7,300 built-in cities in 26 languages, `"City, Country"`, or exact coordinates
-- **Cameras & looks:** Flat map, tilted perspective, or 3D globe across 5 built-in map styles + full custom colors
-- **Voice-over sync:** Frame-accurate **"Arrive at next stop"** scheduled actions pin arrivals directly to narration or music cues
+- **Up to 20 stops & waypoints:** ~7,300 built-in cities in 26 languages, `"City, Country"`, exact coordinates, or the bundled offline **`MapKinetic Route Picker.html`** (click directly on the map, add `~` rounded bends to steer around coasts and islands, and paste straight into Resolve)
+- **Vehicles, cameras & looks:** Plane, **Car**, and **Ship** markers (Car & Ship stay locked to the 3D globe surface); flat map, tilted perspective, or 3D globe across 5 built-in map styles + full custom colors, with closer zoom on short routes in Flat/Tilted views
+- **Pacing & labels:** **Intermediate Stops** modes (`Stops`, `No Pause`, `Pins Only`, `Path Bends`), `-` in Labels to hide individual stop text while keeping pins, plus frame-accurate **"Arrive at next stop"** scheduled actions for voice-over sync
 - **Formats:** Auto-adapts to `16:9`, `9:16`, `1:1`, and `4:5`, HD to UHD (`23.976–60 fps`)
 - **Free Trial ($0):** Faint watermark, Cobalt Brief look, flat camera, 2 stops, English labels, up to 1080p. Installing Full keeps existing project settings.
 
-🔗 [Download MapKinetic Free Trial / Full](https://iamkoltunov.gumroad.com/l/mapkinetic?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=mapkinetic_section) · 📺 [Custom Coordinates & Stop Timing Tutorial](https://youtu.be/Mr5OGzO377I)
+🔗 [Download MapKinetic Free Trial / Full](https://iamkoltunov.gumroad.com/l/mapkinetic?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=mapkinetic_section) · 📺 [What's New in 1.1](https://youtu.be/cPaD954HtC4) · [1.1 Tutorial](https://youtu.be/Q7rOWc997a0) · [Custom Coordinates & Timing](https://youtu.be/Mr5OGzO377I)
 
 ### 2. Animated Data Charts — Excel & Google Sheets in DaVinci Resolve
 Copy a table from **Excel or Google Sheets** (tab-separated, comma CSV, or semicolon CSV) and paste it directly into the Inspector to generate animated charts on the Edit page without manual keyframes.
