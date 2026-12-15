@@ -11,7 +11,7 @@ Every flagship tool includes a **Free Trial ($0)** to test on your own timeline 
 | Tool / Pack | Best For | Format | Resolve Support | Pricing | Links & Walkthrough |
 |---|---|---|---|---|---|
 | **MapKinetic** | Offline animated travel & documentary route maps | `.drfx` Edit Page Generator | Resolve **21.2+** (Free & Studio) | Free Trial `$0` · Full `$49` | [Get MapKinetic](https://iamkoltunov.gumroad.com/l/mapkinetic?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=mapkinetic) · [Preview](https://youtu.be/AX5FY_p1Spk) · [What's New 1.1](https://youtu.be/cPaD954HtC4) · [1.1 Tutorial](https://youtu.be/Q7rOWc997a0) |
-| **Animated Data Charts** | Excel / Google Sheets → animated Bar Race, Line & Share charts | `.drfx` Edit Page Generators | Resolve **21.2+** (Free & Studio) | Free Trial `$0` · Full `$25` | [Get Charts](https://iamkoltunov.gumroad.com/l/davincidatacharts?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=animated_data_charts) · [Preview](https://youtu.be/jnJRLYVsYV8) · [Tutorial](https://youtu.be/6fuGPHC_-rc) |
+| **Data Visualization Suite 3.0** | Excel / Google Sheets → 8 animated chart types (Race, Line, Share, Pie/Donut, Bar, Area/Finance, KPI, Gauge) | `.drfx` Edit Page Generators | Resolve **21.2+** (Free & Studio) | Free Trial `$0` · Full `$49` | [Get Data Vis Suite](https://iamkoltunov.gumroad.com/l/davincidatacharts?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=data_vis_suite) · [Preview](https://youtu.be/moyUSU5jakc) · [4-Min Tutorial](https://youtu.be/eo_pypOqcVU) |
 | **MultiFrame** | Automatic split-screen grids, collages & up to 50-clip video walls | Lua Script + `.drfx` | Resolve **20.3+ / 21.x** (Free & Studio) | Free Trial `$0` (1–3 clips) · Full `$35` (1–50 clips) | [Get MultiFrame](https://iamkoltunov.gumroad.com/l/multiframe-for-davinci-resolve?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=multiframe) · [Preview](https://youtu.be/mf42Ss6I9YU) · [Trial Tutorial](https://youtu.be/e3cZdp2FA0c) · [50-Clip Wall](https://youtu.be/pk4QJMA6lFY) |
 | **Kinetic Slides** | Modular animated typography & photo/video slide layouts | Fusion Macro / `.drfx` | Resolve Free & Studio | Free Demo `$0` · Full `$17` | [Get Kinetic Slides](https://iamkoltunov.gumroad.com/l/nmpov?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=kinetic_slides) · [Preview](https://youtu.be/mIkPOvIU2O4) |
 | **AE Fusion 3D Bridge** | Bidirectional 3D camera, nulls & planes transfer (AE ↔ Fusion/Resolve) | Utility Script | Resolve/Fusion + After Effects | Free Trial `$0` · Full `$35` | [Get 3D Bridge](https://iamkoltunov.gumroad.com/l/ae-fusion-3d-bridge?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=ae_fusion_bridge) · [Preview](https://youtu.be/emWVAsjbwfA) |
@@ -23,6 +23,13 @@ Every flagship tool includes a **Free Trial ($0)** to test on your own timeline 
 ---
 
 ## Value Bundles
+
+### DaVinci Resolve Documentary & Data Bundle — $79 (Save $19 vs $98 separately)
+Two flagship offline Edit Page generators built for documentary, travel, news, finance, and explainer videos:
+- **MapKinetic 1.1** (Full Version, `$49` value) — up to 20 stops, offline Route Picker, Plane/Car/Ship, 3D Globe
+- **Data Visualization Suite 3.0** (Full Version, `$49` value) — all 8 animated chart generators pasted straight from Excel or Google Sheets
+
+👉 **[Get Documentary & Data Bundle](https://iamkoltunov.gumroad.com/l/resolve-docu-data-bundle?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=docu_data_bundle)**
 
 ### DaVinci Resolve Pro Creator Bundle — $89 (Save 41% vs $151 separately)
 Includes **all 5 full versions** in one one-time purchase with automatic access to future updates:
@@ -54,15 +61,15 @@ Type `"Rome; Tokyo"` or paste latitude/longitude coordinates directly into the I
 
 🔗 [Download MapKinetic Free Trial / Full](https://iamkoltunov.gumroad.com/l/mapkinetic?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=mapkinetic_section) · 📺 [What's New in 1.1](https://youtu.be/cPaD954HtC4) · [1.1 Tutorial](https://youtu.be/Q7rOWc997a0) · [Custom Coordinates & Timing](https://youtu.be/Mr5OGzO377I)
 
-### 2. Animated Data Charts — Excel & Google Sheets in DaVinci Resolve
+### 2. Data Visualization Suite 3.0 — 8 Animated Charts from Excel & Google Sheets
 Copy a table from **Excel or Google Sheets** (tab-separated, comma CSV, or semicolon CSV) and paste it directly into the Inspector to generate animated charts on the Edit page without manual keyframes.
-- **3 chart generators (Full):** **Race** (bar chart race), **Line** (trends over time), and **Share** (stacked composition)
-- **Scale:** 2–8 series across 2–12 periods; adapts automatically to `16:9`, `9:16`, and `1:1` timelines
+- **8 chart generators (Full):** **Race** (bar chart race), **Line** (multi-series trends), **Share** (stacked composition), **Pie & Donut** (part-to-whole with optional center readout), **Vertical Bar** (grouped or stacked, positive & negative values), **Area & Finance** (gain/loss relative to opening level), **KPI Counter** (metrics with deltas & sparklines), and **Gauge** (up to 3 values vs target)
+- **Scale & framing:** Adapts automatically to `16:9`, `9:16`, and `1:1` timelines in DaVinci Resolve `21.2+` (Free & Studio)
 - **Design & alpha overlays:** Editorial, Night, Clean Light themes + Custom Colors, Continuous Flow pacing, delta badges, leader card, transparent background / ProRes 4444 alpha overlay support
 - **Zero font hassle:** Manrope font is embedded inside the `.drfx`
-- **Free Trial ($0):** Includes `Animated Data Charts Trial.drfx` (`Race Trial` generator), Quick Start PDF, and 3-minute tutorial.
+- **Free Trial ($0):** Includes `Data Visualization Suite Trial.drfx` (Race Trial in Night theme, 2–3 series, TRIAL badge) and Trial Quick Start PDF with sample table.
 
-🔗 [Download Animated Data Charts Free Trial / Full](https://iamkoltunov.gumroad.com/l/davincidatacharts?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=charts_section) · 📺 [3-Minute Walkthrough](https://youtu.be/6fuGPHC_-rc)
+🔗 [Download Data Visualization Suite 3.0 Free Trial / Full](https://iamkoltunov.gumroad.com/l/davincidatacharts?utm_source=github&utm_medium=referral&utm_campaign=resolve_catalog&utm_content=charts_section) · 📺 [Product Preview (All 8 Charts)](https://youtu.be/moyUSU5jakc) · [4-Minute Walkthrough](https://youtu.be/eo_pypOqcVU)
 
 ### 3. MultiFrame — Automatic Split-Screen & Video Wall Builder
 Select clips, stills, Timeline, Compound Clip, or Fusion Clip sources in your Media Pool or timeline and generate an editable multi-screen layout in one click, then adjust everything in the Edit page Inspector or Fusion node graph.
@@ -76,7 +83,7 @@ Select clips, stills, Timeline, Compound Clip, or Fusion Clip sources in your Me
 
 ## Installation Quick Reference
 
-### `.drfx` Generators, Transitions & Macros (`MapKinetic`, `Animated Data Charts`, `Transitions`)
+### `.drfx` Generators, Transitions & Macros (`MapKinetic`, `Data Visualization Suite 3.0`, `Transitions`)
 1. Download and extract the `.zip` package.
 2. Double-click the `.drfx` file to install automatically into DaVinci Resolve.
 3. Restart Resolve if needed, then locate the tool under **Effects → Toolbox → Generators** (or **Transitions** / **Titles**).
@@ -90,15 +97,36 @@ Select clips, stills, Timeline, Compound Clip, or Fusion Clip sources in your Me
 
 ---
 
+## Tool Comparisons & Compatibility
+
+### MapKinetic vs GeoLayers 3 / Google Earth Studio
+| Feature | MapKinetic 1.1 (DaVinci Resolve) | GeoLayers 3 (After Effects) | Google Earth Studio |
+|---|---|---|---|
+| **Runs inside Resolve Edit Page** | Yes (native `.drfx`, no round-tripping) | No (After Effects only) | No (external render + import) |
+| **Offline capability** | 100% offline (~7,300 cities + Route Picker) | Online tile servers (offline cache limited) | Online required |
+| **Resolve Free & Studio support** | Both Free & Studio (`21.2+`) | N/A | External video import |
+| **Pricing model** | `$49` one-time (Free Trial `$0`) | Paid license + map tile plans | Free (attribution / external workflow) |
+
+### Data Visualization Suite 3.0 vs Manual Fusion Keyframing / After Effects
+| Feature | Data Visualization Suite 3.0 (Resolve) | Manual Fusion Keyframing | After Effects Chart Workflows |
+|---|---|---|---|
+| **Direct Excel / Google Sheets paste** | Yes (TSV / CSV directly in Inspector) | No (manual keyframes/expressions) | Requires extra scripts/CSV setup |
+| **Chart types included** | 8 (`Race`, `Line`, `Share`, `Pie & Donut`, `Vertical Bar`, `Area & Finance`, `KPI`, `Gauge`) | Build each from scratch | Separate templates/scripts |
+| **Auto 16:9 / 9:16 / 1:1 framing** | Automatic per timeline | Manual re-layout | Manual re-comping |
+| **Resolve Free & Studio + Alpha** | Both Free & Studio (`21.2+`), ProRes 4444 alpha | Both Free & Studio | External render + import |
+| **Font setup** | Manrope embedded (zero install) | Manual | Manual |
+
+---
+
 ## Frequently Asked Questions (FAQ)
 
 - **Do these tools work in DaVinci Resolve Free, or do I need Studio?**  
-  They work in **both DaVinci Resolve Free and Studio** on Windows and macOS (`MapKinetic` and `Animated Data Charts` require Resolve `21.2+`; `MultiFrame` runs on Resolve `20.3+` / `21.x`; Linux is not supported for `MultiFrame`).
+  They work in **both DaVinci Resolve Free and Studio** on Windows and macOS (`MapKinetic` and `Data Visualization Suite 3.0` require Resolve `21.2+`; `MultiFrame` runs on Resolve `20.3+` / `21.x`; Linux is not supported for `MultiFrame`).
 - **Are these monthly subscriptions or one-time purchases?**  
   Every tool and bundle is a **one-time purchase** with no recurring subscription, including updates in your Gumroad Library.
 - **Can I test them before paying?**  
-  Yes — `MapKinetic`, `Animated Data Charts`, `MultiFrame`, `Kinetic Slides`, `Seamless Transitions`, and `AE Fusion 3D Bridge` all have **Free Trial / Free Demo (`$0`)** options on their product pages.
-- **Do MapKinetic or Animated Data Charts need internet access while editing?**  
+  Yes — `MapKinetic`, `Data Visualization Suite 3.0`, `MultiFrame`, `Kinetic Slides`, `Seamless Transitions`, and `AE Fusion 3D Bridge` all have **Free Trial / Free Demo (`$0`)** options on their product pages.
+- **Do MapKinetic or Data Visualization Suite 3.0 need internet access while editing?**  
   No. Both run completely offline inside DaVinci Resolve once installed.
 - **Do they work for vertical `9:16` Shorts/Reels and `4K` timelines?**  
   Yes. Generators and macros adapt dynamically across `16:9`, `9:16`, `1:1`, and `4:5` timelines at HD, UHD, and 4K+ resolutions.
