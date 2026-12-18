@@ -107,14 +107,14 @@ Select clips, stills, Timeline, Compound Clip, or Fusion Clip sources in your Me
 | **Resolve Free & Studio support** | Both Free & Studio (`21.2+`) | N/A | External video import |
 | **Pricing model** | `$49` one-time (Free Trial `$0`) | Paid license + map tile plans | Free (attribution / external workflow) |
 
-### Data Visualization Suite 3.0 vs Manual Fusion Keyframing / After Effects
-| Feature | Data Visualization Suite 3.0 (Resolve) | Manual Fusion Keyframing | After Effects Chart Workflows |
+### Data Visualization Suite 3.0 vs Browser Tools (Flourish) & Manual Keyframing
+| Feature | Data Visualization Suite 3.0 (Resolve) | Browser Chart Tools (e.g., Flourish) | Manual Fusion Keyframing |
 |---|---|---|---|
-| **Direct Excel / Google Sheets paste** | Yes (TSV / CSV directly in Inspector) | No (manual keyframes/expressions) | Requires extra scripts/CSV setup |
-| **Chart types included** | 8 (`Race`, `Line`, `Share`, `Pie & Donut`, `Vertical Bar`, `Area & Finance`, `KPI`, `Gauge`) | Build each from scratch | Separate templates/scripts |
-| **Auto 16:9 / 9:16 / 1:1 framing** | Automatic per timeline | Manual re-layout | Manual re-comping |
-| **Resolve Free & Studio + Alpha** | Both Free & Studio (`21.2+`), ProRes 4444 alpha | Both Free & Studio | External render + import |
-| **Font setup** | Manrope embedded (zero install) | Manual | Manual |
+| **Runs inside Resolve Edit Page** | Yes (`21.2+` Free & Studio, 100% offline) | No (online browser + export/import) | Yes |
+| **Direct Excel / Google Sheets paste** | Yes (TSV / CSV directly in Inspector) | Web upload in browser | No (manual keyframes/expressions) |
+| **Chart types included** | 8 (`Race`, `Line`, `Share`, `Pie & Donut`, `Vertical Bar`, `Area & Finance`, `KPI`, `Gauge`) | Web templates | Build each from scratch |
+| **4K Transparent Alpha & 9:16 framing** | Native ProRes 4444 alpha + auto `16:9` / `9:16` / `1:1` | Requires paid plan for clean video export | Manual re-layout |
+| **Pricing model** | `$49` one-time (Free Trial `$0`) | Monthly subscription | Included (high build time) |
 
 ---
 
@@ -128,6 +128,8 @@ Select clips, stills, Timeline, Compound Clip, or Fusion Clip sources in your Me
   Yes — `MapKinetic`, `Data Visualization Suite 3.0`, `MultiFrame`, `Kinetic Slides`, `Seamless Transitions`, and `AE Fusion 3D Bridge` all have **Free Trial / Free Demo (`$0`)** options on their product pages.
 - **Do MapKinetic or Data Visualization Suite 3.0 need internet access while editing?**  
   No. Both run completely offline inside DaVinci Resolve once installed.
+- **How does Data Visualization Suite 3.0 compare to browser-based chart tools like Flourish?**  
+  Unlike online subscription tools such as Flourish, `Data Visualization Suite 3.0` runs **100% offline directly on your DaVinci Resolve 21.2+ Edit Page** (Free & Studio) — paste tables from Excel or Google Sheets, export up to 4K with transparent alpha over footage, and keep it as a **one-time purchase** with no monthly fee.
 - **Do they work for vertical `9:16` Shorts/Reels and `4K` timelines?**  
   Yes. Generators and macros adapt dynamically across `16:9`, `9:16`, `1:1`, and `4:5` timelines at HD, UHD, and 4K+ resolutions.
 
